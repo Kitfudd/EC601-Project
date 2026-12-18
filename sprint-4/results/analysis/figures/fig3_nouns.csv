@@ -1,0 +1,7 @@
+object,code,choice_諾巴,choice_普奈,choice_reported,speaker_majority,depends_on_noun
+straight rod,A02,條,根,根,條,True
+tapered rod,A06,根,根,根,條,False
+round disc,A04,個,片,塊,片,True
+square tile,A01,塊,塊,塊,片,False
+ball,A05,顆,顆,顆,none,False
+cube,A03,個,塊,塊,塊,True

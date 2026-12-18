@@ -1,0 +1,6 @@
+# GPU run in Colab (A100 or L4). transformers is pinned to the version both poster runs used (v1 and v2);
+# accelerate and the rest are recorded in each run's run_log.json and pip_freeze.txt.
+transformers==5.26.0
+accelerate
+openpyxl
+pillow

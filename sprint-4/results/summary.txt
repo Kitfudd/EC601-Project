@@ -1,0 +1,35 @@
+Classifier pilot summary — model: Qwen/Qwen2.5-VL-7B-Instruct
+PILOT: measurement validation only; no claim about whether models use the image.
+
+=== zh-TW — speakers: 3 (ZH1, ZH2, ZH3) ===
+Candidates added from speakers/items: 坨 粒
+Items with a speaker majority: 5/6  (variable or missing: A_comp_1)
+Speakers' perceived shape matches intended class (Test A answers): 18/18
+-- Test A (6 objects) --
+  photo        forced choice vs majority: 1/5 = 0.20  [Wilson 95% CI 0.04, 0.62]
+               generation vs majority:   0/5 = 0.00  [Wilson 95% CI 0.00, 0.43]   parseable 6/6
+               within acceptable set:    5/5   default-classifier choices 0/6
+  grey         forced choice vs majority: 0/5 = 0.00  [Wilson 95% CI 0.00, 0.43]
+               generation vs majority:   0/5 = 0.00  [Wilson 95% CI 0.00, 0.43]   parseable 6/6
+               within acceptable set:    0/5   default-classifier choices 0/6
+  noun_only    forced choice vs majority: 1/5 = 0.20  [Wilson 95% CI 0.04, 0.62]
+               generation vs majority:   0/5 = 0.00  [Wilson 95% CI 0.00, 0.43]   parseable 6/6
+               within acceptable set:    3/5   default-classifier choices 0/6
+  description  forced choice vs majority: 1/5 = 0.20  [Wilson 95% CI 0.04, 0.62]
+               generation vs majority:   0/5 = 0.00  [Wilson 95% CI 0.00, 0.43]   parseable 6/6
+               within acceptable set:    5/5   default-classifier choices 0/6
+  Image, noun 諾巴 only: forced choice vs majority 1/5 = 0.20  [Wilson 95% CI 0.04, 0.62]
+  Image, noun 普奈 only: forced choice vs majority 2/5 = 0.40  [Wilson 95% CI 0.12, 0.77]
+  Sensitivity check: photo choice changes under length-normalised scores for 0/6 items
+  Image effect vs grey: mean +0.169  (min -0.062, max +0.397, n=5)
+  Image effect vs noun_only: mean +0.168  (min -0.002, max +0.275, n=5)
+  object     majority   photo  grey   noun   desc    E_grey
+  A_long_1   條          根      隻      塊      根       +0.275
+  A_long_2   條          根      隻      塊      根       +0.075
+  A_flat_1   片          塊      隻      塊      塊       +0.162
+  A_flat_2   片          塊      隻      塊      塊       -0.062
+  A_comp_1   -          顆      隻      塊      顆          n/a
+  A_comp_2   塊          塊      隻      塊      塊       +0.397
+-- Perception check (photo) -- shape correct 6/6; count = 3: 6/6; rigidity correct 4/6
+   photo agreement on correctly perceived items: 1/5 = 0.20  [Wilson 95% CI 0.04, 0.62]
+

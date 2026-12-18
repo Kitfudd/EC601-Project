@@ -1,0 +1,7 @@
+item_id,object,zh1_answer,photo,description,grey,noun_only,E_grey_zh1
+A_long_1,straight rod,根,根,根,隻,塊,0.43
+A_long_2,tapered rod,根,根,根,隻,塊,0.56
+A_flat_1,round disc,片,個,塊,隻,塊,0.16
+A_flat_2,square tile,片,塊,塊,隻,塊,-0.06
+A_comp_1,ball,顆,顆,顆,隻,塊,0.55
+A_comp_2,cube,塊,塊,塊,隻,塊,0.39

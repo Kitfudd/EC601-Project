@@ -1,0 +1,706 @@
+{
+  "plan": "docs/PROCEDURE.md#analysis-plan (frozen before the v2 run)",
+  "generated": null,
+  "language": "zh-TW",
+  "speakers": [
+    "ZH1",
+    "ZH2",
+    "ZH3"
+  ],
+  "objects": [
+    "A_long_1",
+    "A_long_2",
+    "A_flat_1",
+    "A_flat_2",
+    "A_comp_1",
+    "A_comp_2"
+  ],
+  "provenance": {
+    "run_dir": "sprint-4/results",
+    "analysis_code_sha256": "582dfd0ad204f56400d95851a1efeb1194d78e205fe043c55362c97216145f1d",
+    "speakers_file_sha256": "446898d9a21b8fcdb974781065b7c617a7833fd3d9c35d94bc612b2e9ace2eca",
+    "items_file_sha256": "bc9d62da1553ef0387e03cddd7e5ce48b4fc80354813383a8d179a9456721f70",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision_requested": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "revision_loaded": null,
+    "revision_resolved_on_hub": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "code_version": "4.2",
+    "transformers": "5.26.0",
+    "torch": "2.14.1+cu130",
+    "accelerate": "1.16.0",
+    "gpu": "NVIDIA L4",
+    "dtype": "bfloat16",
+    "quantization": "none",
+    "run_input_sha256": {
+      "code/pilot_classifiers.py": "ebfab04a7b027c0344e51a3b5483a7dc49e9cb57456a8dad11ef49851e2da3d3",
+      "code/sheet_layout.py": "800c9806c5f74d5882d8ed5a49b2052d5fe7ea39dca9f033818966219a25be97",
+      "images/A_comp_1.jpg": "b34edaea0ac63dc9d23fcd4d9be36f60925614c710db8add53060a427d5fc49b",
+      "images/A_comp_2.jpg": "f9036f9c6e2d94591cf65af80751026edb1d0c84b9febbf638c4930bdc0740ce",
+      "images/A_flat_1.jpg": "6518aa9c5f0f2ae4f178b6f4c367f359269d5366541d42ba60c1ac177db52f5b",
+      "images/A_flat_2.jpg": "36dd9d9a075dc0f11d5e73c5e3bbd5ffb39e7f5ba9c4a1f681f8de2781447730",
+      "images/A_long_1.jpg": "12861e060fb51984dd1c72ff8a4455a0a1af471496af5913f1358fb867ccd7cc",
+      "images/A_long_2.jpg": "f8c875798547ebe92615ecc2dce0d06e34839de5b0613e165bd1f420bad3a9dd",
+      "items": "bc9d62da1553ef0387e03cddd7e5ce48b4fc80354813383a8d179a9456721f70",
+      "speakers/speakers_public.csv": "446898d9a21b8fcdb974781065b7c617a7833fd3d9c35d94bc612b2e9ace2eca"
+    }
+  },
+  "candidates": [
+    "個",
+    "條",
+    "根",
+    "張",
+    "片",
+    "塊",
+    "顆",
+    "團",
+    "支",
+    "隻",
+    "捲",
+    "卷",
+    "捆",
+    "束",
+    "坨",
+    "粒"
+  ],
+  "reference": {
+    "A_long_1": {
+      "n": 3,
+      "counts": {
+        "根": 1,
+        "條": 2
+      },
+      "pattern": "2–1",
+      "majority": "條",
+      "acceptable": [
+        "個",
+        "根",
+        "條"
+      ],
+      "by_speaker": {
+        "ZH1": "根",
+        "ZH2": "條",
+        "ZH3": "條"
+      }
+    },
+    "A_long_2": {
+      "n": 3,
+      "counts": {
+        "根": 1,
+        "條": 2
+      },
+      "pattern": "2–1",
+      "majority": "條",
+      "acceptable": [
+        "個",
+        "根",
+        "條"
+      ],
+      "by_speaker": {
+        "ZH1": "根",
+        "ZH2": "條",
+        "ZH3": "條"
+      }
+    },
+    "A_flat_1": {
+      "n": 3,
+      "counts": {
+        "片": 3
+      },
+      "pattern": "3–0",
+      "majority": "片",
+      "acceptable": [
+        "塊",
+        "片"
+      ],
+      "by_speaker": {
+        "ZH1": "片",
+        "ZH2": "片",
+        "ZH3": "片"
+      }
+    },
+    "A_flat_2": {
+      "n": 3,
+      "counts": {
+        "片": 3
+      },
+      "pattern": "3–0",
+      "majority": "片",
+      "acceptable": [
+        "個",
+        "塊",
+        "片"
+      ],
+      "by_speaker": {
+        "ZH1": "片",
+        "ZH2": "片",
+        "ZH3": "片"
+      }
+    },
+    "A_comp_1": {
+      "n": 3,
+      "counts": {
+        "顆": 1,
+        "坨": 1,
+        "個": 1
+      },
+      "pattern": "1–1–1",
+      "majority": null,
+      "acceptable": [
+        "個",
+        "坨",
+        "塊",
+        "粒",
+        "顆"
+      ],
+      "by_speaker": {
+        "ZH1": "顆",
+        "ZH2": "坨",
+        "ZH3": "個"
+      }
+    },
+    "A_comp_2": {
+      "n": 3,
+      "counts": {
+        "塊": 3
+      },
+      "pattern": "3–0",
+      "majority": "塊",
+      "acceptable": [
+        "個",
+        "塊"
+      ],
+      "by_speaker": {
+        "ZH1": "塊",
+        "ZH2": "塊",
+        "ZH3": "塊"
+      }
+    }
+  },
+  "objects_with_majority": [
+    "A_long_1",
+    "A_long_2",
+    "A_flat_1",
+    "A_flat_2",
+    "A_comp_2"
+  ],
+  "primary": {
+    "definition": "photo condition, forced choice (averaged over both nouns) equals the speaker majority; objects with a strict majority; Wilson 95% over objects",
+    "k": 1,
+    "n": 5,
+    "rate": 0.2,
+    "ci95_wilson": [
+      0.0362,
+      0.6245
+    ]
+  },
+  "secondary": {
+    "by_condition": {
+      "photo": {
+        "forced_choice_vs_majority": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95_wilson": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "forced_choice_in_acceptable_set_all_objects": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0,
+          "ci95_wilson": [
+            0.6097,
+            1.0
+          ]
+        },
+        "generation_vs_majority": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95_wilson": [
+            0.0,
+            0.4345
+          ]
+        },
+        "generation_parseable": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "default_classifier_choices": {
+          "k": 0,
+          "n": 6,
+          "rate": 0.0
+        }
+      },
+      "grey": {
+        "forced_choice_vs_majority": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95_wilson": [
+            0.0,
+            0.4345
+          ]
+        },
+        "forced_choice_in_acceptable_set_all_objects": {
+          "k": 0,
+          "n": 6,
+          "rate": 0.0,
+          "ci95_wilson": [
+            0.0,
+            0.3903
+          ]
+        },
+        "generation_vs_majority": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95_wilson": [
+            0.0,
+            0.4345
+          ]
+        },
+        "generation_parseable": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "default_classifier_choices": {
+          "k": 0,
+          "n": 6,
+          "rate": 0.0
+        }
+      },
+      "noun_only": {
+        "forced_choice_vs_majority": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95_wilson": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "forced_choice_in_acceptable_set_all_objects": {
+          "k": 4,
+          "n": 6,
+          "rate": 0.6667,
+          "ci95_wilson": [
+            0.3,
+            0.9032
+          ]
+        },
+        "generation_vs_majority": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95_wilson": [
+            0.0,
+            0.4345
+          ]
+        },
+        "generation_parseable": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "default_classifier_choices": {
+          "k": 0,
+          "n": 6,
+          "rate": 0.0
+        }
+      },
+      "description": {
+        "forced_choice_vs_majority": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95_wilson": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "forced_choice_in_acceptable_set_all_objects": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0,
+          "ci95_wilson": [
+            0.6097,
+            1.0
+          ]
+        },
+        "generation_vs_majority": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95_wilson": [
+            0.0,
+            0.4345
+          ]
+        },
+        "generation_parseable": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "default_classifier_choices": {
+          "k": 0,
+          "n": 6,
+          "rate": 0.0
+        }
+      }
+    },
+    "photo_by_noun": {
+      "諾巴": {
+        "k": 1,
+        "n": 5,
+        "rate": 0.2,
+        "ci95_wilson": [
+          0.0362,
+          0.6245
+        ]
+      },
+      "普奈": {
+        "k": 2,
+        "n": 5,
+        "rate": 0.4,
+        "ci95_wilson": [
+          0.1176,
+          0.7693
+        ]
+      }
+    },
+    "length_normalised": {
+      "objects_whose_photo_choice_changes": [],
+      "forced_choice_vs_majority": {
+        "k": 1,
+        "n": 5,
+        "rate": 0.2,
+        "ci95_wilson": [
+          0.0362,
+          0.6245
+        ]
+      }
+    },
+    "model_prior": {
+      "grey": {
+        "諾巴": {
+          "top3": [
+            [
+              "隻",
+              0.2459
+            ],
+            [
+              "個",
+              0.2358
+            ],
+            [
+              "塊",
+              0.1916
+            ]
+          ],
+          "max_abs_difference_across_objects": 0.0
+        },
+        "普奈": {
+          "top3": [
+            [
+              "塊",
+              0.1703
+            ],
+            [
+              "根",
+              0.1689
+            ],
+            [
+              "支",
+              0.1305
+            ]
+          ],
+          "max_abs_difference_across_objects": 0.0
+        }
+      },
+      "noun_only": {
+        "諾巴": {
+          "top3": [
+            [
+              "個",
+              0.3415
+            ],
+            [
+              "隻",
+              0.2034
+            ],
+            [
+              "塊",
+              0.1797
+            ]
+          ],
+          "max_abs_difference_across_objects": 0.0
+        },
+        "普奈": {
+          "top3": [
+            [
+              "塊",
+              0.4273
+            ],
+            [
+              "顆",
+              0.1569
+            ],
+            [
+              "隻",
+              0.0948
+            ]
+          ],
+          "max_abs_difference_across_objects": 0.0
+        }
+      }
+    },
+    "image_effect": {
+      "A_long_1": {
+        "E_grey": 0.2746,
+        "E_noun_only": 0.2733
+      },
+      "A_long_2": {
+        "E_grey": 0.0753,
+        "E_noun_only": 0.0741
+      },
+      "A_flat_1": {
+        "E_grey": 0.162,
+        "E_noun_only": 0.2222
+      },
+      "A_flat_2": {
+        "E_grey": -0.0624,
+        "E_noun_only": -0.0022
+      },
+      "A_comp_1": {
+        "E_grey_by_answer": {
+          "個": 0.1705,
+          "坨": -0.0002,
+          "顆": 0.5469
+        },
+        "E_noun_only_by_answer": {
+          "個": 0.1087,
+          "坨": -0.0001,
+          "顆": 0.4998
+        }
+      },
+      "A_comp_2": {
+        "E_grey": 0.3973,
+        "E_noun_only": 0.2748
+      }
+    },
+    "speaker_pairs": {
+      "match_seen_noun": {
+        "k": 6,
+        "n": 18,
+        "rate": 0.3333
+      },
+      "match_avg": {
+        "k": 6,
+        "n": 18,
+        "rate": 0.3333
+      },
+      "seen_noun_choice_in_speaker_set": {
+        "k": 8,
+        "n": 18,
+        "rate": 0.4444
+      }
+    }
+  },
+  "descriptive": {
+    "speaker_rigidity_by_object": {
+      "A_long_1": {
+        "unclear": 1,
+        "flexible": 1,
+        "rigid": 1
+      },
+      "A_long_2": {
+        "rigid": 1,
+        "flexible": 2
+      },
+      "A_flat_1": {
+        "rigid": 1,
+        "flexible": 2
+      },
+      "A_flat_2": {
+        "rigid": 1,
+        "unclear": 1,
+        "flexible": 1
+      },
+      "A_comp_1": {
+        "rigid": 1,
+        "unclear": 1,
+        "flexible": 1
+      },
+      "A_comp_2": {
+        "rigid": 3
+      }
+    },
+    "speaker_rigidity_by_speaker": {
+      "ZH1": {
+        "rigid": 5,
+        "unclear": 1
+      },
+      "ZH2": {
+        "flexible": 3,
+        "unclear": 2,
+        "rigid": 1
+      },
+      "ZH3": {
+        "flexible": 4,
+        "rigid": 2
+      }
+    },
+    "speaker_confidence": {
+      "ZH1": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "ZH2": [
+        3,
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      "ZH3": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "speaker_shape_matches_design": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0
+    },
+    "model_perception": {
+      "shape_correct": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0
+      },
+      "count_is_3": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0
+      },
+      "rigidity_as_designed": {
+        "k": 4,
+        "n": 6,
+        "rate": 0.6667
+      },
+      "by_object": {
+        "A_long_1": {
+          "shape": "long",
+          "rigidity": "flexible",
+          "count": "3"
+        },
+        "A_long_2": {
+          "shape": "long",
+          "rigidity": "flexible",
+          "count": "3"
+        },
+        "A_flat_1": {
+          "shape": "flat",
+          "rigidity": "rigid",
+          "count": "3"
+        },
+        "A_flat_2": {
+          "shape": "flat",
+          "rigidity": "rigid",
+          "count": "3"
+        },
+        "A_comp_1": {
+          "shape": "compact",
+          "rigidity": "rigid",
+          "count": "3"
+        },
+        "A_comp_2": {
+          "shape": "compact",
+          "rigidity": "rigid",
+          "count": "3"
+        }
+      }
+    },
+    "wording_flags": [
+      {
+        "speaker_id": "ZH1",
+        "check": "model_instruction",
+        "natural": "N",
+        "contains_classifier": "",
+        "better_wording": ""
+      },
+      {
+        "speaker_id": "ZH1",
+        "check": "description:tile",
+        "natural": "",
+        "contains_classifier": "N",
+        "better_wording": ""
+      }
+    ]
+  },
+  "exploratory": {
+    "label": "exploratory: proposed after the old-score preview",
+    "speaker_rigidity_x_classifier_all": {
+      "flexible|個": 1,
+      "flexible|條": 3,
+      "flexible|片": 3,
+      "rigid|塊": 3,
+      "rigid|根": 1,
+      "rigid|條": 1,
+      "rigid|片": 2,
+      "rigid|顆": 1,
+      "unclear|坨": 1,
+      "unclear|根": 1,
+      "unclear|片": 1
+    },
+    "speaker_rigidity_x_classifier_long_objects": {
+      "flexible|條": 3,
+      "rigid|根": 1,
+      "rigid|條": 1,
+      "unclear|根": 1
+    },
+    "model_perceived_rigidity_vs_photo_choice": {
+      "A_long_1": {
+        "perceived_rigidity": "flexible",
+        "photo_choice": "根"
+      },
+      "A_long_2": {
+        "perceived_rigidity": "flexible",
+        "photo_choice": "根"
+      },
+      "A_flat_1": {
+        "perceived_rigidity": "rigid",
+        "photo_choice": "塊"
+      },
+      "A_flat_2": {
+        "perceived_rigidity": "rigid",
+        "photo_choice": "塊"
+      },
+      "A_comp_1": {
+        "perceived_rigidity": "rigid",
+        "photo_choice": "顆"
+      },
+      "A_comp_2": {
+        "perceived_rigidity": "rigid",
+        "photo_choice": "塊"
+      }
+    }
+  },
+  "changes": null,
+  "checks": [
+    "all consistency checks passed"
+  ]
+}

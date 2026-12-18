@@ -1,0 +1,27 @@
+# Never commit: raw answer sheets, private keys, model weights, environments
+*.xlsx
+!docs/materials/*.xlsx
+speakers/
+pilot_private/
+models/
+.venv/
+venv/
+
+# Run outputs that can carry more than the public speaker file
+**/results/**/speakers.csv
+**/results/**/speakers_public.csv
+results/_dry/
+results/rerun/
+
+# Large or generated files
+*.zip
+*.mp4
+*.mov
+
+# Python, notebooks, OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini

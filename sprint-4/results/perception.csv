@@ -1,0 +1,7 @@
+lang,item_id,intended_shape,intended_rigidity,shape,rigidity,count,text
+zh-TW,A_long_1,long,rigid,long,flexible,3,形狀=細長；軟硬=軟；數量=3
+zh-TW,A_long_2,long,rigid,long,flexible,3,形狀=細長；軟硬=軟；數量=3
+zh-TW,A_flat_1,flat,rigid,flat,rigid,3,形狀=扁平；軟硬=硬；數量=3
+zh-TW,A_flat_2,flat,rigid,flat,rigid,3,形狀=扁平；軟硬=硬；數量=3
+zh-TW,A_comp_1,compact,rigid,compact,rigid,3,形狀=小而厚；軟硬=硬；數量=3
+zh-TW,A_comp_2,compact,rigid,compact,rigid,3,形狀=小而厚；軟硬=硬；數量=3

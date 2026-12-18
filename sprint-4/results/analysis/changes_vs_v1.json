@@ -1,0 +1,315 @@
+{
+  "note": "v1 = record transcribed from the poster v1 results sheets; v2 recomputed against ZH1 alone. Post-hoc comparison.",
+  "choices": [
+    {
+      "item_id": "A_long_1",
+      "object": "straight rod",
+      "condition": "photo",
+      "v1": "根",
+      "v2": "根",
+      "changed": false
+    },
+    {
+      "item_id": "A_long_2",
+      "object": "tapered rod",
+      "condition": "photo",
+      "v1": "根",
+      "v2": "根",
+      "changed": false
+    },
+    {
+      "item_id": "A_flat_1",
+      "object": "round disc",
+      "condition": "photo",
+      "v1": "個",
+      "v2": "塊",
+      "changed": true
+    },
+    {
+      "item_id": "A_flat_2",
+      "object": "square tile",
+      "condition": "photo",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_comp_1",
+      "object": "ball",
+      "condition": "photo",
+      "v1": "顆",
+      "v2": "顆",
+      "changed": false
+    },
+    {
+      "item_id": "A_comp_2",
+      "object": "cube",
+      "condition": "photo",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_long_1",
+      "object": "straight rod",
+      "condition": "description",
+      "v1": "根",
+      "v2": "根",
+      "changed": false
+    },
+    {
+      "item_id": "A_long_2",
+      "object": "tapered rod",
+      "condition": "description",
+      "v1": "根",
+      "v2": "根",
+      "changed": false
+    },
+    {
+      "item_id": "A_flat_1",
+      "object": "round disc",
+      "condition": "description",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_flat_2",
+      "object": "square tile",
+      "condition": "description",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_comp_1",
+      "object": "ball",
+      "condition": "description",
+      "v1": "顆",
+      "v2": "顆",
+      "changed": false
+    },
+    {
+      "item_id": "A_comp_2",
+      "object": "cube",
+      "condition": "description",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_long_1",
+      "object": "straight rod",
+      "condition": "grey",
+      "v1": "隻",
+      "v2": "隻",
+      "changed": false
+    },
+    {
+      "item_id": "A_long_2",
+      "object": "tapered rod",
+      "condition": "grey",
+      "v1": "隻",
+      "v2": "隻",
+      "changed": false
+    },
+    {
+      "item_id": "A_flat_1",
+      "object": "round disc",
+      "condition": "grey",
+      "v1": "隻",
+      "v2": "隻",
+      "changed": false
+    },
+    {
+      "item_id": "A_flat_2",
+      "object": "square tile",
+      "condition": "grey",
+      "v1": "隻",
+      "v2": "隻",
+      "changed": false
+    },
+    {
+      "item_id": "A_comp_1",
+      "object": "ball",
+      "condition": "grey",
+      "v1": "隻",
+      "v2": "隻",
+      "changed": false
+    },
+    {
+      "item_id": "A_comp_2",
+      "object": "cube",
+      "condition": "grey",
+      "v1": "隻",
+      "v2": "隻",
+      "changed": false
+    },
+    {
+      "item_id": "A_long_1",
+      "object": "straight rod",
+      "condition": "noun_only",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_long_2",
+      "object": "tapered rod",
+      "condition": "noun_only",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_flat_1",
+      "object": "round disc",
+      "condition": "noun_only",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_flat_2",
+      "object": "square tile",
+      "condition": "noun_only",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_comp_1",
+      "object": "ball",
+      "condition": "noun_only",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    },
+    {
+      "item_id": "A_comp_2",
+      "object": "cube",
+      "condition": "noun_only",
+      "v1": "塊",
+      "v2": "塊",
+      "changed": false
+    }
+  ],
+  "counts": [
+    {
+      "measure": "photo_vs_zh1",
+      "v1": [
+        4,
+        6
+      ],
+      "v2": [
+        4,
+        6
+      ]
+    },
+    {
+      "measure": "description_vs_zh1",
+      "v1": [
+        4,
+        6
+      ],
+      "v2": [
+        4,
+        6
+      ]
+    },
+    {
+      "measure": "grey_vs_zh1",
+      "v1": [
+        0,
+        6
+      ],
+      "v2": [
+        0,
+        6
+      ]
+    },
+    {
+      "measure": "noun_only_vs_zh1",
+      "v1": [
+        1,
+        6
+      ],
+      "v2": [
+        1,
+        6
+      ]
+    },
+    {
+      "measure": "photo_諾巴_only_vs_zh1",
+      "v1": [
+        2,
+        6
+      ],
+      "v2": [
+        2,
+        6
+      ]
+    },
+    {
+      "measure": "photo_普奈_only_vs_zh1",
+      "v1": [
+        5,
+        6
+      ],
+      "v2": [
+        5,
+        6
+      ]
+    }
+  ],
+  "image_effect_zh1": [
+    {
+      "item_id": "A_long_1",
+      "object": "straight rod",
+      "classifier": "根",
+      "v1_rounded": 0.43,
+      "v2": 0.4242,
+      "difference": -0.0058
+    },
+    {
+      "item_id": "A_long_2",
+      "object": "tapered rod",
+      "classifier": "根",
+      "v1_rounded": 0.56,
+      "v2": 0.5628,
+      "difference": 0.0028
+    },
+    {
+      "item_id": "A_flat_1",
+      "object": "round disc",
+      "classifier": "片",
+      "v1_rounded": 0.16,
+      "v2": 0.162,
+      "difference": 0.002
+    },
+    {
+      "item_id": "A_flat_2",
+      "object": "square tile",
+      "classifier": "片",
+      "v1_rounded": -0.06,
+      "v2": -0.0624,
+      "difference": -0.0024
+    },
+    {
+      "item_id": "A_comp_1",
+      "object": "ball",
+      "classifier": "顆",
+      "v1_rounded": 0.55,
+      "v2": 0.5469,
+      "difference": -0.0031
+    },
+    {
+      "item_id": "A_comp_2",
+      "object": "cube",
+      "classifier": "塊",
+      "v1_rounded": 0.39,
+      "v2": 0.3973,
+      "difference": 0.0073
+    }
+  ]
+}

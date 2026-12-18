@@ -1,0 +1,7 @@
+code,item_id,form,speaker_ZH1,speaker_ZH2,speaker_ZH3,pattern,majority,acceptable_set,model_photo,model_grey,model_noun_only,model_description,P_photo_choice,P_photo_majority,model_photo_length_normalised,model_generation_photo,E_grey,E_noun_only,model_perceived_shape,model_perceived_rigidity,speaker_rigidity
+A02,A_long_1,straight rod,根,條,條,2–1,條,個|根|條,根,隻,塊,根,0.5222,0.2878,根,根,0.2746,0.2733,long,flexible,"{""unclear"": 1, ""flexible"": 1, ""rigid"": 1}"
+A06,A_long_2,tapered rod,根,條,條,2–1,條,個|根|條,根,隻,塊,根,0.6607,0.0886,根,根,0.0753,0.0741,long,flexible,"{""rigid"": 1, ""flexible"": 2}"
+A04,A_flat_1,round disc,片,片,片,3–0,片,塊|片,塊,隻,塊,塊,0.2679,0.251,塊,個,0.162,0.2222,flat,rigid,"{""rigid"": 1, ""flexible"": 2}"
+A01,A_flat_2,square tile,片,片,片,3–0,片,個|塊|片,塊,隻,塊,塊,0.8552,0.0266,塊,塊,-0.0624,-0.0022,flat,rigid,"{""rigid"": 1, ""unclear"": 1, ""flexible"": 1}"
+A05,A_comp_1,ball,顆,坨,個,1–1–1,none,個|坨|塊|粒|顆,顆,隻,塊,顆,0.6526,,顆,個,,,compact,rigid,"{""rigid"": 1, ""unclear"": 1, ""flexible"": 1}"
+A03,A_comp_2,cube,塊,塊,塊,3–0,塊,個|塊,塊,隻,塊,塊,0.5783,0.5783,塊,個,0.3973,0.2748,compact,rigid,"{""rigid"": 3}"

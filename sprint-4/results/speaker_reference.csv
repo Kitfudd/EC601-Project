@@ -1,0 +1,7 @@
+lang,item_id,n_speakers,majority,distribution,acceptable,source
+zh-TW,A_long_1,3,條,"{""根"": 1, ""條"": 2}",個|根|條,speakers
+zh-TW,A_long_2,3,條,"{""根"": 1, ""條"": 2}",個|根|條,speakers
+zh-TW,A_flat_1,3,片,"{""片"": 3}",塊|片,speakers
+zh-TW,A_flat_2,3,片,"{""片"": 3}",個|塊|片,speakers
+zh-TW,A_comp_1,3,variable/none,"{""顆"": 1, ""坨"": 1, ""個"": 1}",個|坨|塊|粒|顆,speakers
+zh-TW,A_comp_2,3,塊,"{""塊"": 3}",個|塊,speakers

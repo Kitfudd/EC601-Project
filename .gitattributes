@@ -1,0 +1,3 @@
+# Store every file byte-for-byte (no line-ending conversion), so the SHA-256
+# fingerprints recorded in sprint-4/results match after a clone on any system.
+* -text
